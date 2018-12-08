@@ -1,1 +1,13 @@
 * ICPC
+  Every year the ACM club sends students to compete in the ICPC programming competition at UNL.
+** When
+   Start of November, the exact date changes every year
+** How to register
+   Gather a list of interested students and send that to the club's faculty sponsor.
+   They will create an account for everyone. Interested students must check their email for an email from ICPC with instructions on how to complete registration on [[https://icpc.baylor.edu/]].
+   They will need to reset their password and fill in additional information about shirt sizes and contact information.
+** Money
+   Student registration costs $25. If a student does not register fast enough, there is a $10 late fee. The university will pay for the registration and travel costs.
+** Practice Sessions
+   In the past, we've done practice sessions for students interested in doing well in the competition. These should start up at the beginning of the semester, and students should meet weekly to prepare.
+   Dr. Morrison [[mailto:bbmorrison@unomaha.edu]] and Dr. Gelfond [[mailto:ggelfond@unomaha.edu]] have helped coach students during study sessions. Contact them to organize future sessions.
