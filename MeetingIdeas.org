@@ -1,1 +1,4 @@
 * Meeting Ideas
+** Lightning Talks
+** Workshops
+** Guest Speakers
