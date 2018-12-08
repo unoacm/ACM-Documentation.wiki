@@ -1,1 +1,9 @@
 * Guest Speakers
+  Typically, we've had guest speakers come in once a month and give a talk about something they are interested in. They have always provided food and usually bring company swag.
+** Previous Guest Speakers
+*** Elizabeth Davis (Gallup)
+    Elizabeth Davis gave a talk about A11Y and designing websites with accessibility in mind.
+*** Anthony Carlson (Farm Credit Services of America)
+    Anthony [[mailto:Anthony.Carlson@fcsamerica.com]], along with a couple engineers at FCSA, gave a talk about live application monitoring at FCSA.
+*** Yuliya Lierler (UNO)
+    Dr. Lierler[[ mailto:ylierler@unomaha.edu]] gave a talk about the UNO Grad Program, which included a panel of current grad students for Q/A.
