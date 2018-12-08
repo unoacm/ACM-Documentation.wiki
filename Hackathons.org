@@ -1,1 +1,7 @@
 * Hackathons
+** HackISU
+   Iowa State Hackathon [[https://hackisu.org/]] that takes place every year. 
+*** Number of students sent
+    11 students were sent to form 3 teams.
+*** Hotels
+    We spent 3 nights at the Gateway Hotel and Conference Center [[http://gatewayames.com/]].
