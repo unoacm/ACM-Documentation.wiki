@@ -1,0 +1,3 @@
+* ACM Documentation
+  This wiki contains the information gathered throughout the years of running the UNO ACM club.
+  It lists previous meeting plans, guest speaker contact information, events ACM has attended, budget information, and more.
