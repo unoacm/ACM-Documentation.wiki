@@ -1,0 +1,9 @@
+* Contacts
+** Leigh Choi 
+   Leigh is the club coordinator. She can help reserve rooms and pay for events < $500. (she is also very nice, so be sure to thank her)
+** Gregory Gelfond
+   Club faculty sponsor. Work with Greg to communicate with UNO faculty and other professors on various matters.
+** Subu
+   Chair of Computer Science at UNO. He sometimes helps out with the club.
+** Deepak
+   Assistant Dean of PKI. Holds all the money for club events > $500, so contact him and Subu for organizing hackathon trips and large events.
