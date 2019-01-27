@@ -4,6 +4,6 @@
 ** Gregory Gelfond
    Club faculty sponsor. Work with Greg to communicate with UNO faculty and other professors on various matters.
 ** Subu
-   Chair of Computer Science at UNO. He sometimes helps out with the club.
+   Chair of Computer Science at UNO. He never helps out with the club.
 ** Deepak
    Assistant Dean of PKI. Holds all the money for club events > $500, so contact him and Subu for organizing hackathon trips and large events.
