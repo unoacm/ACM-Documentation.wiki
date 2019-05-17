@@ -5,3 +5,9 @@
     11 students were sent to form 3 teams.
 *** Hotels
     We spent 3 nights at the Gateway Hotel and Conference Center [[http://gatewayames.com/]].
+** PickHacks
+Missouri S&T Hackathon [[https://pickhacks.io/]].
+*** Number of students sent
+9 students went to form 3 teams.
+*** Hotels
+We spent 2 nights at the Econo Lodge [[https://www.choicehotels.com/missouri/rolla/econo-lodge-hotels/mo055?source=gyxt]]
