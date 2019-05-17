@@ -1,4 +1,7 @@
 * Meeting Ideas
 ** Lightning Talks
+Short (15 minutes tops) presentations that students and members give about technology they are interested in.
 ** Workshops
+Interactive and hands-on activities for members to learn about something they might not know about. We've done workshops on Arduinos, Raspberry Pi's, and various algorithms.
 ** Guest Speakers
+Speakers from the Software Development industry give a talk about something they find interesting or useful. Typically, guest speakers provide food and swag for students. These act as a good opportunity for those looking for jobs to get one.
