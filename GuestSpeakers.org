@@ -4,6 +4,7 @@
 *** Elizabeth Davis (Gallup)
     Elizabeth Davis [[mailto:Elizabeth_davies@gallup.com]] gave a talk about A11Y and designing websites with accessibility in mind.
 *** Anthony Carlson (Farm Credit Services of America)
-    Anthony [[mailto:Anthony.Carlson@fcsamerica.com]], along with a couple engineers at FCSA, gave a talk about live application monitoring at FCSA.
+    Anthony [[mailto:Anthony.Carlson@fcsamerica.com]], along with a couple engineers at FCSA, gave a talk about live application monitoring at FCSA in Fall 2018.
+    He also came back in Spring 2019 to talk about blockchain.
 *** Yuliya Lierler (UNO)
     Dr. Lierler [[mailto:ylierler@unomaha.edu]] gave a talk about the UNO Grad Program, which included a panel of current grad students for Q/A.
