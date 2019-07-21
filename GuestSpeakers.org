@@ -3,6 +3,8 @@
 ** Previous Guest Speakers
 *** Elizabeth Davis (Gallup)
     Elizabeth Davis [[mailto:Elizabeth_davies@gallup.com]] gave a talk about A11Y and designing websites with accessibility in mind.
+*** Alex James
+    Alex James (email pending) gave a talk about his experience through an undergrad in CS/math, grad school for CS, and his work at Garmin doing audio encryption in Fall 2018 as part of a join ACM and Math Dept event.
 *** Anthony Carlson (Farm Credit Services of America)
     Anthony [[mailto:Anthony.Carlson@fcsamerica.com]], along with a couple engineers at FCSA, gave a talk about live application monitoring at FCSA in Fall 2018.
     He also came back in Spring 2019 to talk about blockchain.
