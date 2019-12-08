@@ -3,7 +3,7 @@
 ** When
    Start of November, the exact date changes every year
 ** How to register
-   Gather a list of interested students and send that to the club's faculty sponsor.
+   Gather a list of interested students as well as their teams and send that to the coach.
    They will create an account for everyone. Interested students must check their email for an email from ICPC with instructions on how to complete registration on [[https://icpc.baylor.edu/]].
    They will need to reset their password and fill in additional information about shirt sizes and contact information.
 ** Money
