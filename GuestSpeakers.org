@@ -10,3 +10,6 @@
     He also came back in Spring 2019 to talk about blockchain.
 *** Yuliya Lierler (UNO)
     Dr. Lierler [[mailto:ylierler@unomaha.edu]] gave a talk about the UNO Grad Program, which included a panel of current grad students for Q/A.
+
+*** Kirby Bohling (Google)
+    Kirby Bohling [[mailto:kirby.bohling@gmail.com]], gave a talk about a difficult problem he solved regarding identifying users at a casino in Fall 2019. It used a lot of cool things like DFAs, tries, levenshtein's, etc. He's always down to help out and give a talk, so reach out to Dr. Elder and him.
