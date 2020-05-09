@@ -11,3 +11,11 @@ Missouri S&T Hackathon [[https://pickhacks.io/]].
 9 students went to form 3 teams.
 *** Hotels
 We spent 2 nights at the Econo Lodge [[https://www.choicehotels.com/missouri/rolla/econo-lodge-hotels/mo055?source=gyxt]]
+** HackKU
+   Kansas State Hackathon [[https://hackku.org/]] that takes place every year.
+*** Recent Activity
+**** Spring 2020
+***** Number of students sent
+      ~10 students were sent to form 3 teams. IEEE club also came.
+***** Hotels
+      We spent 2 nights at the Quality Inn & Suites in Lawrence, Kansas [[https://www.choicehotels.com/kansas/lawrence/quality-inn-hotels]].
