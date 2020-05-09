@@ -1,6 +1,6 @@
 * ACM Requirements
   ACM proper requires student organizations to do a few things in order to maintain 
-  good standing with the [official ACM organization](https://www.acm.org/).
+  good standing with the [official ACM organization [https://www.acm.org/]].
 ** Active Member List
    ACM chapters *are required* to maintain an active member list. The list can be in whatever format. Chapters must have a minimum of 10 members.
 ** Officer Roles
