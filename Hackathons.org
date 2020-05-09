@@ -1,4 +1,9 @@
 * Hackathons
+** HackUNO
+   University of Nebraska at Omaha Hackathon (ours!) [[http://hackuno.com/]] GitHub Repository: [[https://github.com/unoacm/HackUNO-Website]].
+*** Recent Activity
+**** Spring 2020
+     We had around 40 people show up, with many sponsors including First National Bank of Omaha, Conagra, Maverick Productions, and Orion.
 ** HackISU
    Iowa State Hackathon [[https://hackisu.org/]] that takes place every year. 
 *** Number of students sent
