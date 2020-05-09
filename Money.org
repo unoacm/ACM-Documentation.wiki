@@ -1,2 +1,5 @@
 * Money
 Funding for the ACM club is primary handled through the Dean's office. Typically, anything under $1,000 is approved through Leigh Choi, so long as it goes towards a good cause (hackathon travel, events, guest speakers). Anything over $1,000 should handled by Dr. Khazanchi directly. Create a budget report and schedule a meeting to plan out the event.
+
+* Bookkeeping
+  The current bookkeeping document for Spring 2020 is located here: [[https://docs.google.com/spreadsheets/d/14sxUPH7M2rKsf4jh6G4Vz1MkBI5qdCP-ExFsNsXhsfA/edit?usp=sharing]].
