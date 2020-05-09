@@ -5,4 +5,4 @@
 *** Student Organization Account
     ACM has a Student Organization Account at Milo Bail. This account is used to reimburse officers for events, not to be able to withdraw whenever.
 * Bookkeeping
-  The bookkeeping document for Spring 2020 is located here: [[https://docs.google.com/spreadsheets/d/14sxUPH7M2rKsf4jh6G4Vz1MkBI5qdCP-ExFsNsXhsfA/edit?usp=sharing]].
+  The bookkeeping document for Spring 2020 is located here: [[https://docs.google.com/spreadsheets/d/14sxUPH7M2rKsf4jh6G4Vz1MkBI5qdCP-ExFsNsXhsfA/edit?usp=sharing]]. This is keeping track of our on-hand cash.
