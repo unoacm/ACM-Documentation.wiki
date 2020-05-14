@@ -18,4 +18,4 @@
 *** Kirby Bohling (Google)
     Kirby Bohling [[mailto:kirby.bohling@gmail.com]], gave a talk about a difficult problem he solved regarding identifying users at a casino in Fall 2019. It used a lot of cool things like DFAs, tries, levenshtein's, etc. He's always down to help out and give a talk, so reach out to Dr. Elder and him.
 *** Cary Clark (BHMI)
-    Cary Clark [[mailto:cary.clark@bhmi.com]] gave a talk about using context and dependency injection in order to customize software modules/plugins for different customer requests.
+    Cary Clark [[mailto:cary.clark@bhmi.com]] gave a talk about using context and dependency injection in order to customize software modules/plugins for different customer requests in Fall 2020.
