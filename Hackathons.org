@@ -4,12 +4,17 @@
 *** Recent Activity
 **** Spring 2020
      We had around 40 people show up, with many sponsors including First National Bank of Omaha, Conagra, Maverick Productions, and Orion.
+*** Planning
+    Generally, advertising for the event should start 6 months before the event takes place. This means that a venue needs 
+    to be booked, fliers need to be made, companies have already been contacted, and the website updated. If you want MLH 
+    sponsorship, they need to be contacted 4 months before the event. More info about previous years and retro's 
+    containing notes about what went well/didn't can be found on the drive.
 ** HackISU
-   Iowa State Hackathon [[https://hackisu.org/]] that takes place every year. 
+   Iowa State Hackathon [[https://hackisu.org/]] that takes place every year.
 *** Number of students sent
     11 students were sent to form 3 teams.
 *** Hotels
-    We spent 3 nights at the Gateway Hotel and Conference Center [[http://gatewayames.com/]].
+    We spent 2 nights at the Gateway Hotel and Conference Center [[http://gatewayames.com/]].
 ** PickHacks
 Missouri S&T Hackathon [[https://pickhacks.io/]].
 *** Number of students sent
@@ -21,6 +26,6 @@ We spent 2 nights at the Econo Lodge [[https://www.choicehotels.com/missouri/rol
 *** Recent Activity
 **** Spring 2020
 ***** Number of students sent
-      ~10 students were sent to form 3 teams. IEEE club also came.
+      ~10 students were sent to form 3 teams. IEEE club also came seperately, but we made a big Omaha crew.
 ***** Hotels
       We spent 2 nights at the Quality Inn & Suites in Lawrence, Kansas [[https://www.choicehotels.com/kansas/lawrence/quality-inn-hotels]].
