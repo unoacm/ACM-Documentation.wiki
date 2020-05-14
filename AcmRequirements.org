@@ -8,12 +8,12 @@
 ** Annual Report
    ACM's fiscal year begins on July 1st and closes June 30th. *Every student chapter is required
    to file an annual report each fiscal year*. This report should contain:
-   More information about this report can be found here: [[https://www.acm.org/chapters/chapter-policies]]
    - Basic finances and census: this section must be completed first
    - Cash & Disbursements
    - Meetings and Recent Activities
    - Upcoming activities
    - Authorization and signatures
    - finalization of the report
+   More information about this report can be found here: [[https://www.acm.org/chapters/chapter-policies]]
 ** Engage Registration
 The ACM club is required to re-register for Engage at the end of each semester. Typically this doesn't take that long, but be sure to have a copy of the ACM rules and keep a log of all the equipment that the club owns that costs more than $500.
