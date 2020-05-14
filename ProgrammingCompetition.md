@@ -11,7 +11,7 @@ Prizes are also distributed based on the above brackets.
 About a month before the competition, have a volunteer meeting after a normal meeting to get people to write problems. Give them about 2 weeks to write, then meet again to assign who will test each person's problem. Then, have a final meeting the week of the competition to make sure they load up onto Code Court and any last minute changes.
 ### Prizes
 Previous prizes have included monitors, keyboards, [Arduino Starter Kits](https://store.arduino.cc/usa/arduino-starter-kit), [Exploding Kittens](https://explodingkittens.com/), and speakers.
-UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu)~~ for prize information a week and a half before the event.
+UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu)~~ for prize information 2 weeks before the competition.
 ### Gathering Student Interest
 * The programming competition is one of the larger ACM events, so it is important to regularly annoy students with reminders of the event.
 * Have Farida send out an email to all PKI students with the date, time, and location of the event.
