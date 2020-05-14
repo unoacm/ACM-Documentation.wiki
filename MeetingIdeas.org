@@ -2,7 +2,7 @@
 ** Lightning Talks
 Short (15 minutes tops) presentations that members give about technology they are interested in. Make a sign-up form at the beginning of each semester, and ask members individually to give talks about 2-4 weeks before you want them to give it.
 ** Workshops
-Interactive and hands-on activities for members to learn about something they might not know about. We've done workshops on Arduinos, Raspberry Pi's, and various algorithms.
+Interactive and hands-on activities for members to learn about something they might not know about. We've done workshops on Arduinos, Raspberry Pi's, various algorithms, and to get ready for hackathons.
 *** Arduino Repository
     We have a GitHub repository with Arduino activities, tutorials, and code ([[https://github.com/unoacm/Arduino-Workshop]]).
 *** Raspberry Pi Repository
