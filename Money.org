@@ -1,8 +1,21 @@
 * Money
-** Options
-*** Dean's Office
-    We typically contact the Dean's Office to help sponsor hackathons and our programming competitions. There is no proper protocol for getting sponsorship from the Dean's Office. We typically ask for $1000-$2000 within a year, spread out between multiple events. WARNING! If you get sponsored by the Dean's Office, then they may require the event to be considered a college event, not an ACM event.
-*** Student Organization Account
-    ACM has a Student Organization Account at Milo Bail. This account is used to reimburse officers for events, not to be able to withdraw whenever.
-* Bookkeeping
-  The bookkeeping document for Spring 2020 is located here: [[https://docs.google.com/spreadsheets/d/14sxUPH7M2rKsf4jh6G4Vz1MkBI5qdCP-ExFsNsXhsfA/edit?usp=sharing]]. This is keeping track of our on-hand cash.
+** Dean's Office
+   ACM usually contacts Deepak Khazanchi and Subu for things like programming competition pizza/prizes, hackathon trips, and 
+   ICPC. They will tell you that any funding and fundraising must go through them, but they are lying/wrong. However, go 
+   through them fund events that you don't need to have sponsored by companies. Any event that uses their funding, it could 
+   be considered a UNO/department affiliated events (pros and cons), and any leftover money will be put back into the Dean's 
+   office funds, not ACM funds.
+** Raising Money
+   Money can be raised by contacting companies to sponsor an event (like HackUNO), or holding a fundraiser.
+*** Contacting Companies 
+    A list of companies contacts can be found in the HackUNO drive. Contrary to the what Dean's office and other CS 
+    faculty will tell you, you DO NOT need to involve Deepak Khazanchi with any fundraising or contacting of companies. 
+    Any challenge to this claim or threats from faculty can be solved by contacting Alex Young.
+*** LAN Party
+    ACM hosts a LAN party every spring semester in February/March. Entry is usually $25 for food, and $20 the day off, but 
+    without food. Advertising for this needs to go up at the beginning of the semester on both campuses.
+** Student Organization Account
+    ACM has a Student Organization Account at Milo Bail. This account is used to reimburse officers/volunteers for events 
+    and club spending. You have to go to Milo Bail to pick up a reimbursement form, fill it out, and bring it back.
+** On-Hand Cash
+   Held by the treasurer. Keep careful track of this money via an excel spreadsheet in the officer drive.
