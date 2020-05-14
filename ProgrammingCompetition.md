@@ -7,6 +7,8 @@ These competitions are run using a software called [codecourt](https://github.co
 Every semester the ACM club hosts a programming competition for the UNO students. 
 Questions are divided up into 1400, 1620, and open bracket style questions.
 Prizes are also distributed based on the above brackets.
+### Writing Problems
+About a month before the competition, have a volunteer meeting after a normal meeting to get people to write problems. Give them about 2 weeks to write, then meet again to assign who will test each person's problem. Then, have a final meeting the week of the competition to make sure they load up onto Code Court and any last minute changes.
 ### Prizes
 Previous prizes have included monitors, keyboards, [Arduino Starter Kits](https://store.arduino.cc/usa/arduino-starter-kit), [Exploding Kittens](https://explodingkittens.com/), and speakers.
 UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu)~~ for prize information a week and a half before the event.
