@@ -9,7 +9,7 @@ Questions are divided up into 1400, 1620, and open bracket style questions.
 Prizes are also distributed based on the above brackets.
 ### Prizes
 Previous prizes have included monitors, keyboards, [Arduino Starter Kits](https://store.arduino.cc/usa/arduino-starter-kit), [Exploding Kittens](https://explodingkittens.com/), and speakers.
-UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu) for prize information a week and a half before the event.~~
+UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu)~~ for prize information a week and a half before the event.
 ### Gathering Student Interest
 * The programming competition is one of the larger ACM events, so it is important to regularly annoy students with reminders of the event.
 * Have Farida send out an email to all PKI students with the date, time, and location of the event.
