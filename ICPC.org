@@ -1,5 +1,5 @@
 * ICPC
-  Every year the ACM club sends students to compete in the ICPC programming competition at UNL.
+  Every year the ACM club sends students to compete in the ICPC programming competition at a regional contest site (previously UNL).
 ** When
    Start of November, the exact date changes every year
 ** How to register
