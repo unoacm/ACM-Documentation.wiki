@@ -18,3 +18,6 @@ Make sure to book a room plenty far in advance using Engage. You need to do it a
 
 # Officer Meetings
 Try to have an officer meeting once a week to make sure everyone's on the same page and to set aside time to plan things.
+
+# Login Info
+It's probably on discord somewhere.
