@@ -10,11 +10,11 @@
     Previous prizes have included monitors, keyboards, [Arduino Starter Kits](https://store.arduino.cc/usa/arduino-starter-kit), [Exploding Kittens](https://explodingkittens.com/), and speakers.
     UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu) for prize information a week and a half before the event.~~
 ### Gathering Student Interest
-    * The programming competition is one of the larger ACM events, so it is important to regularly annoy students with reminders of the event.
-    * Have Farida send out an email to all PKI students with the date, time, and location of the event.
-    * Have professors make in-class and canvas announcements notifying and encouraging students to go.
-    * It would be nice if professors offered extra credit for attending and helping with the event, although most professors aren't willing to offer this.
-    * Notify the ACM members of the event.
+* The programming competition is one of the larger ACM events, so it is important to regularly annoy students with reminders of the event.
+* Have Farida send out an email to all PKI students with the date, time, and location of the event.
+* Have professors make in-class and canvas announcements notifying and encouraging students to go.
+* It would be nice if professors offered extra credit for attending and helping with the event, although most professors aren't willing to offer this.
+* Notify the ACM members of the event.
 ## High School Programming Competition
    Every year on the Friday of CS-Education-Week, the ACM club hosts a high-school programming competition.
 ### Questions
