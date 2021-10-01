@@ -21,6 +21,6 @@ UNO pays for the prizes. ~~Contact [Leigh Choi](mailto:heichoi@unomaha.edu)~~ fo
 ## High School Programming Competition
 Every year on the Friday of CS-Education-Week, the ACM club hosts a high-school programming competition.
 ### Questions
-Questions are re-used from the college programming competition. Students in AP-CS have about as much (if not, more) programming ability as 1400 and 1620 students.
+Questions are re-used from the college programming competition. Students in AP-CS have may have a 1400 or 1620 level programming ability.
 ### Prizes
 Prizes are handled by the PKI faculty.
